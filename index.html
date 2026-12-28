@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Amazônia Bike — Loja, Aluguel e Oficina em Belém | Prévia não oficial</title>
+<meta name="description" content="Prévia não oficial, feita como proposta, de um novo site para a Amazônia Bike, na Av. João Paulo II, Curió-Utinga, Belém. Este não é o site oficial da loja.">
+<meta name="theme-color" content="#0f2419">
+<meta property="og:title" content="Amazônia Bike Belém | Prévia não oficial">
+<meta property="og:description" content="Proposta de novo site para a Amazônia Bike — venda, aluguel, peças e oficina de bicicletas na Av. João Paulo II, Belém.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f2419'/%3E%3Ccircle cx='20' cy='40' r='10' fill='none' stroke='%2328b463' stroke-width='4'/%3E%3Ccircle cx='44' cy='40' r='10' fill='none' stroke='%2328b463' stroke-width='4'/%3E%3Cpath d='M20 40 L30 24 L44 40 M28 24 L37 24' fill='none' stroke='%23ffffff' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --forest:#0f2419;
+  --forest-2:#163324;
+  --paper:#f4f6f2;
+  --soft:#e7ece4;
+  --card:#ffffff;
+  --ink:#121e17;
+  --mut:#4c5d52;
+  --line:#d3ddd1;
+  --trail:#1f8a4c;
+  --trail-h:#176d3b;
+  --lime:#6ee7a0;
+  --on-dark:#eef5ef;
+  --on-dark-2:#b9cec0;
+  --hh:72px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{display:flex;flex-direction:column;background:var(--paper);color:var(--ink);font:400 17px/1.65 "Inter",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+::selection{background:#1f8a4c30}
+#sc{flex:1;min-height:0;overflow:hidden auto;scroll-padding-top:calc(var(--hh) + 16px)}
+#page{overflow-x:clip}
+h1,h2,h3,.disp{font-family:"Space Grotesk",sans-serif;font-weight:700;line-height:1.04;letter-spacing:-.03em;text-wrap:balance}
+h1{font-size:clamp(2.7rem,6.6vw,5.1rem)}
+h2{font-size:clamp(2.05rem,4.2vw,3.1rem)}
+h3{font-size:1.3rem;line-height:1.2}
+.mono{font-family:"JetBrains Mono",monospace}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:3px solid var(--trail);outline-offset:3px}
+.w{width:min(1160px,100% - 40px);margin-inline:auto}
+
+.note{background:#15291e;color:#c2d6c8;font-size:.8rem;text-align:center;padding:8px 16px;border-bottom:1px solid #ffffff1a}
+header{position:sticky;top:0;z-index:20;background:rgba(15,36,25,.96);backdrop-filter:blur(10px);color:#fff;border-bottom:2px solid var(--trail)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:var(--hh);padding:10px 0}
+.brand{display:flex;align-items:center;gap:12px}
+.brand-mark{width:42px;height:42px;border-radius:10px;background:var(--forest-2);border:1px solid #6ee7a044;display:grid;place-items:center}
+.brand strong{display:block;font-family:"Space Grotesk",sans-serif;font-size:1.18rem;letter-spacing:-.01em;color:#fff;line-height:1.05}
+.brand small{display:block;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--lime)}
+nav{display:flex;align-items:center;gap:24px;font-size:.92rem;color:var(--on-dark-2)}
+nav a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 22px;border-radius:8px;font-weight:600;font-size:.94rem;transition:transform .2s ease,background .2s ease}
+.btn-trail{background:var(--trail);color:#fff}
+.btn-trail:hover{background:var(--trail-h);transform:translateY(-1px)}
+.btn-lime{background:var(--lime);color:#0a1d13;font-weight:700}
+.btn-lime:hover{background:#8cf0b4;transform:translateY(-1px)}
+.btn-ghost{border:1px solid #ffffff3a;color:#fff}
+.btn-ghost:hover{border-color:var(--lime);color:var(--lime)}
+
+.hero{background:var(--forest);color:#fff;padding:66px 0 0;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 80% 20%,rgba(110,231,160,.14),transparent 46%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:46px;align-items:center;position:relative}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:"JetBrains Mono",monospace;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--lime);margin-bottom:18px}
+.eyebrow::before{content:"";width:24px;height:2px;background:var(--lime)}
+.hero p.lead{margin-top:20px;font-size:1.08rem;color:var(--on-dark-2);max-width:54ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+
+.route-card{background:var(--forest-2);border:1px solid #ffffff1c;border-radius:16px;padding:30px;display:grid;gap:18px}
+.route-top{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ffffff18;padding-bottom:16px}
+.route-top span{font-family:"JetBrains Mono",monospace;font-size:.76rem;color:var(--lime);text-transform:uppercase;letter-spacing:.1em}
+.metrics{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.metric{background:#0d1f15;border:1px solid #ffffff14;border-radius:10px;padding:16px}
+.metric strong{display:block;font-family:"Space Grotesk",sans-serif;font-size:1.8rem;color:#fff;line-height:1}
+.metric small{display:block;margin-top:6px;font-size:.8rem;color:var(--on-dark-2)}
+
+.strip{margin-top:60px;background:#0b1a12;border-top:1px solid #ffffff16}
+.strip-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:22px 0}
+.strip-grid small{display:block;font-family:"JetBrains Mono",monospace;font-size:.72rem;text-transform:uppercase;letter-spacing:.1em;color:var(--lime);margin-bottom:4px}
+.strip-grid strong{font-size:.94rem;font-weight:500;color:#fff}
+
+section{padding:84px 0}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:42px}
+.sec-head p{max-width:52ch;color:var(--mut)}
+.tag{display:block;font-family:"JetBrains Mono",monospace;font-size:.76rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--trail);margin-bottom:10px}
+
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.svc{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--forest);border-radius:12px;padding:28px;transition:transform .25s ease,border-top-color .25s ease}
+.svc:hover{transform:translateY(-4px);border-top-color:var(--trail)}
+.svc .idx{font-family:"JetBrains Mono",monospace;font-size:.85rem;color:var(--trail);margin-bottom:12px;display:block}
+.svc p{margin-top:10px;color:var(--mut);font-size:.95rem}
+
+.club{background:var(--soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.club-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:42px;align-items:center}
+.club-box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:30px;display:grid;gap:14px}
+.club-box div{display:flex;justify-content:space-between;gap:12px;padding-bottom:12px;border-bottom:1px solid var(--line);font-size:.95rem}
+.club-box div:last-child{border-bottom:none;padding-bottom:0}
+
+.cta{background:var(--forest);color:#fff;border-radius:16px;padding:48px;display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center;border-left:4px solid var(--lime)}
+.cta p{color:var(--on-dark-2);margin-top:12px}
+.cta-card{background:var(--forest-2);border:1px solid #ffffff1c;border-radius:12px;padding:28px}
+.cta-card .row{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid #ffffff14;font-size:.93rem}
+.cta-card .btn{width:100%;margin-top:18px}
+
+footer{background:#09150f;color:#9eb3a5;padding:34px 0 92px;font-size:.86rem}
+.ft{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+
+.mbar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--forest);border-top:2px solid var(--lime);padding:10px 16px calc(10px + env(safe-area-inset-bottom))}
+.mbar a{display:flex;align-items:center;justify-content:center;background:var(--lime);color:#0a1d13;font-weight:700;padding:13px;border-radius:8px;font-size:.95rem}
+body.bar-off .mbar{transform:translateY(110%);transition:transform .25s ease}
+
+@media (max-width:720px){header .btn{display:none}.hero{padding-top:38px}.hd{min-height:60px}}
+@media (max-width:960px){
+  nav{display:none}
+  .hero-grid,.svc-grid,.club-grid,.cta{grid-template-columns:1fr}
+  .strip-grid{grid-template-columns:repeat(2,1fr)}
+  .cta{padding:30px 22px}
+  .mbar{display:block}
+}
+</style>
+</head>
+<body>
+<div class="note">Prévia não oficial — proposta de novo site para a Amazônia Bike (o domínio amazoniabike.com.br hoje está fora do ar). Este não é o site oficial da loja.</div>
+<header>
+  <div class="w hd">
+    <a class="brand" href="#topo">
+      <div class="brand-mark" aria-hidden="true">
+        <svg width="26" height="26" viewBox="0 0 64 64"><circle cx="20" cy="40" r="11" fill="none" stroke="#6ee7a0" stroke-width="4.5"/><circle cx="44" cy="40" r="11" fill="none" stroke="#6ee7a0" stroke-width="4.5"/><path d="M20 40 L31 22 L44 40 M28 22 L38 22" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div>
+        <strong>Amazônia Bike</strong>
+        <small>Curió-Utinga · Belém</small>
+      </div>
+    </a>
+    <nav aria-label="Principal">
+      <a href="#servicos">Serviços</a>
+      <a href="#clube">História e Horários</a>
+      <a href="#contato">Localização</a>
+    </nav>
+    <a class="btn btn-lime" href="https://wa.me/5591988856095?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20bikes%2C%20aluguel%20ou%20oficina%20na%20Amaz%C3%B4nia%20Bike." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+  </div>
+</header>
+
+<div id="sc"><div id="page">
+  <section class="hero" id="topo">
+    <div class="w hero-grid">
+      <div>
+        <div class="eyebrow">Av. João Paulo II · Curió-Utinga · Belém</div>
+        <h1>Venda, aluguel e oficina de bikes com DNA de ciclismo paraense.</h1>
+        <p class="lead">Nascida da tradição do Clube Amazônia de Ciclismo (desde 2005) e em atividade na Av. João Paulo II desde 2015. Atendimento direto para quem pedala no Utinga, em trilhas ou nas ruas de Belém.</p>
+        <div class="hero-actions">
+          <a class="btn btn-lime" href="https://wa.me/5591988856095?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20sobre%20aluguel%2C%20venda%20ou%20revis%C3%A3o%20na%20Amaz%C3%B4nia%20Bike." target="_blank" rel="noopener">Falar no WhatsApp</a>
+          <a class="btn btn-ghost" href="#servicos">Ver serviços</a>
+        </div>
+      </div>
+      <div class="route-card">
+        <div class="route-top">
+          <span>Perfil da Loja</span>
+          <span>@amazoniabike</span>
+        </div>
+        <div class="metrics">
+          <div class="metric"><strong>2005</strong><small>Origem no Clube Amazônia de Ciclismo</small></div>
+          <div class="metric"><strong>+11 anos</strong><small>Loja e aluguel na Av. João Paulo II</small></div>
+          <div class="metric"><strong>Seg–Sex</strong><small>09h00 às 19h00</small></div>
+          <div class="metric"><strong>Sábado</strong><small>07h30 às 13h00</small></div>
+        </div>
+      </div>
+    </div>
+    <div class="strip">
+      <div class="w strip-grid">
+        <div><small>Endereço</small><strong>Av. João Paulo II — Curió-Utinga</strong></div>
+        <div><small>Frentes</small><strong>Venda · Aluguel · Peças · Oficina</strong></div>
+        <div><small>Instagram</small><strong>@amazoniabike</strong></div>
+        <div><small>WhatsApp</small><strong>(91) 98885-6095</strong></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="servicos">
+    <div class="w">
+      <div class="sec-head r">
+        <div>
+          <span class="tag">O que fazemos</span>
+          <h2>Estrutura completa para o ciclista em Belém</h2>
+        </div>
+        <p>Da primeira bicicleta até componentes de performance e manutenção preventiva antes do pedal.</p>
+      </div>
+      <div class="svc-grid">
+        <article class="svc r">
+          <span class="idx">01 / VENDA &amp; PEÇAS</span>
+          <h3>Bicicletas e componentes</h3>
+          <p>Modelos para lazer e trilha, além de peças e grupos de transmissão como linha Caloi e componentes Shimano Deore XT.</p>
+        </article>
+        <article class="svc r">
+          <span class="idx">02 / ALUGUEL</span>
+          <h3>Locação de bicicletas</h3>
+          <p>Ponto prático na região do Curió-Utinga para quem quer pedalar em Belém com atendimento rápido pelo WhatsApp.</p>
+        </article>
+        <article class="svc r">
+          <span class="idx">03 / OFICINA</span>
+          <h3>Manutenção e regulagem</h3>
+          <p>Revisão, ajustes e suporte técnico feitos por quem vive o ciclismo competitivo e de trilha no Pará há duas décadas.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="club" id="clube">
+    <div class="w club-grid">
+      <div class="r">
+        <span class="tag">História no Pará</span>
+        <h2>Do Clube Amazônia de Ciclismo para a rua</h2>
+        <p style="margin-top:14px;color:var(--mut)">Tudo começou em 2005 com a fundação do Clube Amazônia de Ciclismo, revelando atletas e conquistando títulos inéditos para o Pará. Desde 2015, a Amazônia Bike reúne loja, aluguel e comunidade ciclista em Belém, participando ativamente de eventos locais.</p>
+      </div>
+      <div class="club-box r">
+        <div><span>Segunda a Sexta</span><strong>09h00 às 19h00</strong></div>
+        <div><span>Sábado</span><strong>07h30 às 13h00</strong></div>
+        <div><span>Domingo</span><strong>Fechado</strong></div>
+        <div><span>Endereço</span><strong>Av. João Paulo II, Curió-Utinga</strong></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato" style="padding-top:32px">
+    <div class="w">
+      <div class="cta r">
+        <div>
+          <span class="tag" style="color:var(--lime)">Atendimento Direto</span>
+          <h2>Reserve sua bike ou agende uma revisão pelo WhatsApp</h2>
+          <p>Fale direto com a equipe da Amazônia Bike para consultar modelos disponíveis, peças, locação e horários da oficina.</p>
+        </div>
+        <div class="cta-card">
+          <div class="row"><span>Endereço</span><strong>Av. João Paulo II — Curió-Utinga</strong></div>
+          <div class="row"><span>WhatsApp</span><strong>(91) 98885-6095</strong></div>
+          <div class="row"><span>Instagram</span><strong>@amazoniabike</strong></div>
+          <a class="btn btn-lime" href="https://wa.me/5591988856095?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20falar%20com%20a%20Amaz%C3%B4nia%20Bike." target="_blank" rel="noopener">Abrir conversa no WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="w ft">
+      <div><strong>Amazônia Bike</strong> · Av. João Paulo II — Curió-Utinga, Belém — PA</div>
+      <div>Prévia não oficial produzida como proposta visual com base em dados públicos.</div>
+    </div>
+  </footer>
+</div></div>
+
+<div class="mbar"><a href="https://wa.me/5591988856095?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20com%20a%20Amaz%C3%B4nia%20Bike." target="_blank" rel="noopener">Chamar no WhatsApp · (91) 98885-6095</a></div>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js" defer></script>
+<script>
+const sc=document.getElementById('sc');
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let contactVisible=false;
+const barState=()=>{
+  const atEnd=sc.scrollTop+sc.clientHeight>=sc.scrollHeight-24;
+  document.body.classList.toggle('bar-off',contactVisible||atEnd);
+};
+if('IntersectionObserver' in window){
+  new IntersectionObserver(es=>{contactVisible=es[0].isIntersecting;barState();},{root:sc,threshold:.08}).observe(document.getElementById('contato'));
+}
+sc.addEventListener('scroll',barState,{passive:true});
+function boot(){
+  const hasGsap=window.gsap&&window.ScrollTrigger;
+  let lenis=null;
+  if(window.Lenis&&!calm){
+    try{
+      lenis=new Lenis({wrapper:sc,content:document.getElementById('page'),lerp:.09,smoothWheel:true});
+      const raf=t=>{lenis.raf(t);requestAnimationFrame(raf)};
+      requestAnimationFrame(raf);
+      if(hasGsap)lenis.on('scroll',ScrollTrigger.update);
+    }catch(e){}
+  }
+  document.querySelectorAll('a[href^="#"]').forEach(a=>{
+    a.addEventListener('click',e=>{
+      const t=document.querySelector(a.getAttribute('href'));
+      if(!t)return;
+      e.preventDefault();
+      if(lenis)lenis.scrollTo(t,{offset:-80});
+      else t.scrollIntoView({behavior:calm?'auto':'smooth'});
+    });
+  });
+  if(!hasGsap||calm)return;
+  gsap.registerPlugin(ScrollTrigger);
+  ScrollTrigger.defaults({scroller:sc});
+  gsap.timeline({defaults:{ease:'power3.out'}}).from('.hero h1, .hero .lead, .hero-actions',{y:14,duration:.65,stagger:.07,clearProps:'transform'});
+  gsap.utils.toArray('.r').forEach(el=>{
+    gsap.from(el,{opacity:0,y:30,duration:.85,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 88%',once:true}});
+  });
+  ScrollTrigger.refresh();
+}
+if(document.readyState==='complete')boot();else addEventListener('load',boot);
+</script>
+</body>
+</html>
